@@ -28,7 +28,7 @@ writeFileSync(
     "utf8"
 );
 
-const optionalFiles = ["README.md", "LICENSE", "LICENSE.md", "changelog.md"];
+const optionalFiles = ["README.md", "LICENSE", "LICENSE.md", "CHANGELOG.md", "changelog.md"];
 for (const fileName of optionalFiles) {
     const source = path.join(repoRoot, fileName);
     if (existsSync(source)) {
